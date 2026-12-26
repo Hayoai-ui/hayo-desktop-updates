@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.0/HAYO-DESKTOP-0.5.0.zip",
-  "sha256": "ef45aae5a6ef9ab97412b103e7dd784636529ac011862b668de99d1aad9461d5",
-  "changes": "Phase 5: secure HTTPS bridge foundation for a user-controlled endpoint (one-time pairing, DPAPI token storage, outbound polling, idempotent SQLite queue, HIGH approval, redacted results, disable/unpair). No direct Muse API claimed. Phases 1-4 preserved.",
-  "published_at": "2026-12-26T22:15:15.972459+00:00",
-  "signature": "040cc94c15304fbbd9617e268d625563c2a700cb63b6e331bb6312ab37456e12209df9f525d501f8a0a424c8295da9ccb91a0c71a04c5dd73c6599bc85545907"
+  "version": "0.5.1",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.1/HAYO-DESKTOP-0.5.1.zip",
+  "sha256": "bc0bc0ae8668630dd73e96f61913b274d452e386cd9d62912b295c92a8ed4b01",
+  "changes": "0.5.1 speed: bridge long-polling (task starts <1s typical, simple task by 5s), Microsoft Store open/search without download, exact Unicode typing (ValuePattern/clipboard) with standing typing approval; HIGH/password/UAC protections preserved. Phases 1-5 preserved.",
+  "published_at": "2026-12-26T22:56:19.251773+00:00",
+  "signature": "65b51166dff68217700432206415a0d6156fd86e095d97992768e7059c86ba1fdfe2bbb164881ddc09e01ce6b2a2691102b098fb946255412f7388aa1e680a08"
 }
