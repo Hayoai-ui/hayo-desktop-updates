@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.1/HAYO-DESKTOP-0.5.1.zip",
-  "sha256": "bc0bc0ae8668630dd73e96f61913b274d452e386cd9d62912b295c92a8ed4b01",
-  "changes": "0.5.1 speed: bridge long-polling (task starts <1s typical, simple task by 5s), Microsoft Store open/search without download, exact Unicode typing (ValuePattern/clipboard) with standing typing approval; HIGH/password/UAC protections preserved. Phases 1-5 preserved.",
-  "published_at": "2026-12-26T22:56:19.251773+00:00",
-  "signature": "65b51166dff68217700432206415a0d6156fd86e095d97992768e7059c86ba1fdfe2bbb164881ddc09e01ce6b2a2691102b098fb946255412f7388aa1e680a08"
+  "version": "0.5.2",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.2/HAYO-DESKTOP-0.5.2.zip",
+  "sha256": "38be70f053609c998a6a86aa483f87b3855cad20de8e610167c5f9cfd9096da5",
+  "changes": "0.5.2 app shortcuts: Desktop + Start Menu «هايو HAYO» shortcut with HAYO icon auto-created on first run/update or «سوّي اختصار هايو», pythonw no console, single-instance focus, window/taskbar/tray icon. Pairing/routines/long-poll speed/security preserved.",
+  "published_at": "2026-12-26T23:20:00+00:00",
+  "signature": "4327490850f2916f1c63b2c89a4af3adf4cf1f07503fbb24dfdd6554fe317e8de8c36fcf3edcffc7fe772f3ba22cd61902b53dc3ee432c0a2076e6c40762ba07"
 }
