@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.2/HAYO-DESKTOP-0.5.2.zip",
-  "sha256": "38be70f053609c998a6a86aa483f87b3855cad20de8e610167c5f9cfd9096da5",
-  "changes": "0.5.2 app shortcuts: Desktop + Start Menu «هايو HAYO» shortcut with HAYO icon auto-created on first run/update or «سوّي اختصار هايو», pythonw no console, single-instance focus, window/taskbar/tray icon. Pairing/routines/long-poll speed/security preserved.",
-  "published_at": "2026-12-26T23:20:00+00:00",
-  "signature": "4327490850f2916f1c63b2c89a4af3adf4cf1f07503fbb24dfdd6554fe317e8de8c36fcf3edcffc7fe772f3ba22cd61902b53dc3ee432c0a2076e6c40762ba07"
+  "version": "0.5.3",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.3/HAYO-DESKTOP-0.5.3.zip",
+  "sha256": "e625bba2eb129db000cab83baa4725d57b13cd8ad4808d7839b46434793ab122",
+  "changes": "0.5.3 shortcut fix: ASCII HAYO.lnk on Desktop + Start Menu (Arabic name mangled to ???? on Windows), validated target/icon/parent dirs and post-save existence. One-shot screenshot on explicit «صوّر الشاشة» only, HIGH approval, bounded JPEG via bridge, logged, no continuous capture. Pairing/single-instance/long-poll speed/security preserved.",
+  "published_at": "2026-12-26T23:35:00+00:00",
+  "signature": "abd6ce0a6e65399c1f2e8c2e8b9967befc6cb324e9c96745cd978f54638867c8c014f331b6a199736b488cc017e57e6681024fa7d26b28a9495d02828489330c"
 }
