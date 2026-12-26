@@ -1,0 +1,8 @@
+{
+  "version": "0.4.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.4.0/HAYO-DESKTOP-0.4.0.zip",
+  "sha256": "be3770c0654b99e442ab82bea15dc33f6d1bff2c4b743050687bc0ac2e3054bb",
+  "changes": "Phase 4: Arabic scheduled routines, background/tray execution, monitoring, missed/interrupted handling, enable/disable/cancel/edit/delete. Phase 1-3 and signed-update security preserved.",
+  "published_at": "2026-12-26T21:43:23.674362+00:00",
+  "signature": "3697809db4b6462a34524cb84e77f4f2e346cbc0067ffa0a52d4d4b64a156c82e60ea0eebfa7bdd86308cedcbf4010d2775090345afb2a35c915ed9d719f0c0d"
+}
