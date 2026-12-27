@@ -1,8 +1,8 @@
 {
-  "version": "0.6.3",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.3/HAYO-DESKTOP-0.6.3.zip",
-  "sha256": "5cb3f6bec4714c837e9c748a78aefceabd467ab5ac2e35068d6f5ea1305feadb",
-  "changes": "0.6.3 voice-start fix: 0.6.2 pressing شغّل الاستماع turned red briefly then listening turned off by itself with state off and no visible error, because start returned success before the thread opened the mic/loaded Vosk and the immediate thread exception was not surfaced. Start is now verified synchronously with a child-process probe (mic+Vosk+Piper, native crash cannot kill HAYO) and a ready event; mic fallbacks across input devices, sample rates (16k/device default/48k/44.1k/32k/22.05k/8k) and channels with resampling to 16kHz mono; new فحص الميكروفون command/button lists input/default devices and test-opens briefly (remote HIGH); exact start/thread errors surface in Voice tab, activity log and bridge حالة الصوت last_error/mic; Piper failure falls back to SAPI with the reason recorded. Pairing, routines, fullscreen, rings, fast model download and emergency latch preserved.",
-  "published_at": "2026-12-27T01:10:00+00:00",
-  "signature": "f1a9c0f91031e735d00ecdcac846b221f30b5592e627b720f45a86697be655a5c4adcaa9970f7cb068cc74358e4ab2ec6503440a48c00bce391ffa1b6bde420f"
+  "version": "0.6.4",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.4/HAYO-DESKTOP-0.6.4.zip",
+  "sha256": "e14e0873cc14bfc493598f7e2cf09ecb884326afc9c977ddc2562f250eab5b89",
+  "changes": "0.6.4 Vosk model repair: Windows 0.6.3 showed Exception Failed to create a model while حالة الصوت said vosk_ready, because readiness only checked am/final.mdl existence and the interrupted 0.6.0 download left a corrupt/incomplete extraction. Vosk readiness now deep-validates all 14 core files at exact official sizes (verified from the official ZIP directory); status distinguishes ready/corrupt/missing with exact missing/wrong-size files. نزّل نماذج الصوت now repairs a corrupt model and new أصلح نماذج الصوت command/button (HIGH, remote HIGH) quarantines the bad extraction, re-downloads/resumes in parallel, re-extracts cleanly, and verifies the model actually loads in a child-process probe before claiming success; load failure quarantines and refuses ready. Also fixed probe argument parsing. Piper, fast download, emergency latch, pairing, routines, fullscreen and rings preserved.",
+  "published_at": "2026-12-27T01:35:00+00:00",
+  "signature": "e7010f1a82cfe51cf795f5e6384eab47986f87232d36d40c5daeb45dbdf5c21c9184bf3b2cd403ca12c2212d11c586294303f485598479a50a5a6e47699d3901"
 }
