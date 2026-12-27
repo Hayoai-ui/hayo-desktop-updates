@@ -1,9 +1,9 @@
 {
-  "version": "2.0.3",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.3/HAYO-DESKTOP-2.0.3.zip",
-  "sha256": "527f3027f4778c650ace84fee730081ee49ef423a09965863ab7953571c91166",
-  "size": 583347,
-  "changes": "Light-stutter pacing fix: 30fps every state (60Hz-aligned), absolute-deadline frame pacing, paint-budget whole-frame render-scale adaptation, fewer ribbon/strand/waveform points. 712 tests OK (61 skipped). Device smoothness acceptance pending.",
-  "published_at": "2026-12-27T22:21:44.986437+00:00",
-  "signature": "238a69b7898e2df1c461c59f03454cf8d8221c5ee65289ebb7a088729ee4f9b5829bb00db5fb266c6ddccbe07dde7a868e80641ae121de59ba8311702f050a02"
+  "version": "2.0.4",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.4/HAYO-DESKTOP-2.0.4.zip",
+  "sha256": "4cd069a253ead85662c1eeacb3156e679bf2aca04238393cd667305eb11d4b18",
+  "size": 586574,
+  "changes": "Rings react to live voice (HAYO speech timed envelope + microphone level, smoothed); headset/Hands-Free/Buds priority with HFP-friendly open and mic_selection diagnostics; audio queue coalescing + partial throttle against dropped blocks. 722 tests OK (61 skipped). Device acceptance pending.",
+  "published_at": "2026-12-27T22:25:05.592217+00:00",
+  "signature": "8ccbf4f1e140e4608a1d3a8467e7edeb689f205a16676c867050ace9ab6622f1b6d80ee73a299cd51f29fa5245489c1c8115d7cadd9b6defaec1193bc3688e08"
 }
