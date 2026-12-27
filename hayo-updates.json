@@ -1,8 +1,8 @@
 {
-  "version": "0.5.3",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.5.3/HAYO-DESKTOP-0.5.3.zip",
-  "sha256": "e625bba2eb129db000cab83baa4725d57b13cd8ad4808d7839b46434793ab122",
-  "changes": "0.5.3 shortcut fix: ASCII HAYO.lnk on Desktop + Start Menu (Arabic name mangled to ???? on Windows), validated target/icon/parent dirs and post-save existence. One-shot screenshot on explicit «صوّر الشاشة» only, HIGH approval, bounded JPEG via bridge, logged, no continuous capture. Pairing/single-instance/long-poll speed/security preserved.",
-  "published_at": "2026-12-26T23:35:00+00:00",
-  "signature": "abd6ce0a6e65399c1f2e8c2e8b9967befc6cb324e9c96745cd978f54638867c8c014f331b6a199736b488cc017e57e6681024fa7d26b28a9495d02828489330c"
+  "version": "0.6.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.0/HAYO-DESKTOP-0.6.0.zip",
+  "sha256": "6137178385c95970d097eadb98cf5ee2319aca39ff8ba1febbdb3b4226315bf9",
+  "changes": "0.6.0 Phase 6: true fullscreen hiding Windows taskbar (F11/button/Arabic command, Esc exits). Local free voice: wake word hayo + Arabic Vosk STT + Piper Arabic male TTS addressing Astaz Hayder, no human pauses, mic off by default with indicator/mute, push-to-talk Ctrl+Alt+H. Models (~396MB) download only on explicit HIGH approval, HTTPS exact-size checked; known commands execute locally with zero Muse credit, unknown questions saved locally without faking Muse answers. Shortcut/screenshot-on-request/long-poll/pairing/routines preserved. Voice indicator is smooth animated rings/core lines only (no central icon/face), pulsing with listening/speaking/executing.",
+  "published_at": "2026-12-26T23:50:00+00:00",
+  "signature": "e74a121e2b6f55dfa4b58be3cf243bd7d8a54e36cc0b796109c56ef8b4be668cf0876c496a5019b51b1e1303281a85479f71fc353b68b92a172529fce8819f09"
 }
