@@ -1,10 +1,10 @@
 {
-  "version": "1.15.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.15.0/HAYO-DESKTOP-1.15.0.zip",
-  "sha256": "b0092e173f75ab6d114a5ec9afaf1f4fa211e92a697342b816fab4d2c3a7528d",
-  "notes": "HAYO DESKTOP 1.15.0",
-  "changes": "## 1.15.0 — Voice reply naturalness: brisker Piper rate (length_scale 0.84), steadier prosody (noise 0.60/0.75), sentence punctuation/pauses kept, sentence-chunk pipelined synthesis (first chunk plays while next synthesizes), stale queued replies skipped, SAPI fallback calmer rate + male Arabic voice preferred. Text+voice toggle and اطفي/شغل صوت الرد preserved. UI/rings/functions preserved. Package/sign only, not published/installed.",
+  "version": "1.16.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.16.0/HAYO-DESKTOP-1.16.0.zip",
+  "sha256": "d3606ef414301b1a8498d0fec7238b265910cda564bfe087cbe00351f3040d1f",
+  "notes": "HAYO DESKTOP 1.16.0",
+  "changes": "## 1.16.0 — Autonomous QC cycle (119+ natural Iraqi/English phrases probed): greetings/chat/emoji/URL never fake file search; English voice-reply/google/screenshot/stop-music; Iraqi volume/media phrases; battery/disk questions local; lock/sleep الحاسبة HIGH; Arabic-Indic digits + percent + جمع calc; local time/date/tomorrow; clock reminders (باجر الساعة 9 / خمسة العصر) with duplicate prevention; triple compound و + بعدين sequence; file move/copy ل+folder; recent files/latest picture; panels/fullscreen variants; app aliases المتصفح/مدير الملفات; engine duplicate submit runs once. UI/rings/voice toggle/self-restart preserved. Package/sign only, not published/installed.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "507d7b01002c1f36bc0d63789a39a5bf785af5c445c4536462145886f097356097aff97b05e7fc1e669b23250e6e13126783d2127817672264c27eea8a4a5c08"
+  "signature": "b99e19df381926bbcc4351b1d2e47448ed49d4783ea9a16c46fc55cb52760016fd681b02eae934852abd5f43d2190a5295ab22b18f713ae3318a171a1e582903"
 }
