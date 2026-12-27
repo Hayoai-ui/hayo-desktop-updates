@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.7.0/HAYO-DESKTOP-0.7.0.zip",
-  "sha256": "cd6a6c72e45cf3d77c56c45b9ee7b5a22863a7bef7077039cea2605af33bbf24",
-  "changes": "0.7.0 local brain start, UI unchanged (final-stage UI only): unified understanding, local memory (remember/recall), capability registry, free-only paid disabled, no heavy model, text commands, voice/gestures deferred. Light/fast measured.",
-  "published_at": "2026-12-27T04:50:00+00:00",
-  "signature": "d62e6a765035d0732f5a3418a3bdb55cda9b30c921e6912e112d47fadeb4685dbd8d650563679dfdf555100574e2f5f95b48c5f429df8544aadb8c32522f5903"
+  "version": "0.7.1",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.7.1/HAYO-DESKTOP-0.7.1.zip",
+  "sha256": "e9f03c3fbc75b61e2b1f0539439161c0a34e6beeb68c3b9668597651c8bec3f9",
+  "changes": "0.7.1 online brain (user: always online, offline is final addition only), UI unchanged: free official cloud engine framework Gemini/Groq/OpenRouter :free/Cloudflare with quota, 429 cooldown and fallback; paid structurally absent; keys DPAPI/env only and refused in commands; engines untested until real probe on device; local planner/memory instant fallback. Light/fast.",
+  "published_at": "2026-12-27T04:55:00+00:00",
+  "signature": "5bf5275c222391d578b342ad27181d9f9d85175eaee89928c8e988e54ed95001dcd363e99e728352776f2e7953e580a43387d01b8bcd5eac2b0ab8b7001d8e0d"
 }
