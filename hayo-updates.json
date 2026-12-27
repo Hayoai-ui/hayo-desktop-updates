@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.7.0/HAYO-DESKTOP-1.7.0.zip",
-  "sha256": "09636c4e77359eeca87e15ca2b5f894087b44b150cef6b5728c9c1d8d61a640b",
-  "notes": "HAYO DESKTOP 1.7.0",
-  "signature": "ef150cafa4b02bb09d8e1e3fffe8039f54a8017849a33185644b39080d6579630773788636bb8f76fb8e55a9c8d5fc74fcb57f9aa3089c98ac08b26d9813b906"
+  "version": "1.8.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.8.0/HAYO-DESKTOP-1.8.0.zip",
+  "sha256": "ca357846c002c7f88b55981f8003dd3c9fe902b84ae87d063bdfb57e46edee2f",
+  "notes": "HAYO DESKTOP 1.8.0",
+  "signature": "7e9aa3c9580522ddafcdfe25502e2ebad3a130690ba0a2d321c5e6ed3a3da597b73b1ba9ada599da88b1efd6ea56359da1b4fb29a43d179605d372c0d8c38203"
 }
