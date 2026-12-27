@@ -1,10 +1,10 @@
 {
-  "version": "1.19.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.19.0/HAYO-DESKTOP-1.19.0.zip",
-  "sha256": "22c41605fff4f97c9ace76ab073abe2422b2c5d95c2417642e404637ad0d6b20",
-  "notes": "HAYO DESKTOP 1.19.0",
-  "changes": "Voice mic root fix + faster clearer speech + English voice sample; voice reply OFF.",
+  "version": "1.20.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.20.0/HAYO-DESKTOP-1.20.0.zip",
+  "sha256": "a892085468c55e0813b062fb27173da15578b5d74845b43e669d22af1d76c261",
+  "notes": "HAYO DESKTOP 1.20.0",
+  "changes": "English voice conversation + compound English commands + mic scan timeout.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "d4a7c70911e1f2a756e772a8564a85cf223670c7a0c5ce65c22ef4e6ca328566cd1a1668e7ee0cda78e0ba08208df66667073bbdc2601515030a2bd167f55407"
+  "signature": "76687f5656e1932d52ec4efef706cff445cca80a5ddc0168853450dfed88837eec2caf0001e79f5c2c4c9e3179b8bec90a124655a497455fd8abd627f731b205"
 }
