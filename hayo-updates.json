@@ -1,9 +1,9 @@
 {
-  "version": "2.0.1",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.1/HAYO-DESKTOP-2.0.1.zip",
-  "sha256": "bdea0d15e66c18f32ca17e05e00e3cd9ea260eed3455c05815ab79c02e200e93",
-  "size": 578200,
-  "changes": "Installable from 1.28.0 (only START_HERE.bat ships; 2.0.0 was refused on device for extra .bat files). Smoother rings (12fps idle, adaptive step-down), delayed app indexing, gentler background scanning. Post-2.0.0 audit fixes: reply language, approval safety, context, planner, engine, English system-noun titles. 698 tests OK (61 skipped); verified with the extracted 1.28.0 package inspector. Device voice acceptance pending.",
-  "published_at": "2026-12-27T21:56:27.564927+00:00",
-  "signature": "51c681c0d404fcf801ef479f975c51e1c6fdaf411384a492b074db5aaebfa73996f504a8d56312d07f4bdb83b9fdef5e1ad3825ffd724bcead8ea457c837f803"
+  "version": "2.0.2",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.2/HAYO-DESKTOP-2.0.2.zip",
+  "sha256": "c52fa03a29e58790229dfd2fd5429a586fb719c8f47d55cecf4463e157b72d0a",
+  "size": 582272,
+  "changes": "Ring smoothness root fix: static scene cached, only moving arcs rasterise per frame, idle 24fps/active 30fps, render-scale adaptation never fps drop, cached background/pens/trig. 706 tests OK (61 skipped). Device smoothness acceptance pending.",
+  "published_at": "2026-12-27T22:15:06.701007+00:00",
+  "signature": "9f5a73fc6ff9ed5bf3fdbbde073d23e7370bca856a75bf978ff95ac33965e65fef35c3c26f467506bb449411777970aa24d1133ceb63dc5709cc803eecda1a02"
 }
