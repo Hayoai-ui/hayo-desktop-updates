@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.8.0/HAYO-DESKTOP-0.8.0.zip",
-  "sha256": "dd4cac5f7a38771676fe8deccab6657f649d34d1abcab0b205d07ad31ad1d59c",
-  "changes": "HAYO BRAIN A-F: multi-engine architecture, memory/context/planning/recovery, failure tests; UI unchanged; device activation pending",
-  "published_at": "2026-12-27T06:05:11.370716+00:00",
-  "signature": "9ed9d46aa27d6192c2855534d9d41ef66151562b2ab7022772d07073797e6b3bccd797dfa1b530285a4f2b97d6d62edc3ce0cac711ffa31f42903b4a0b415e0f"
+  "version": "0.8.1",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.8.1/HAYO-DESKTOP-0.8.1.zip",
+  "sha256": "0295677b49a6a4bbf0cc209389218e8b2ac753283774a1136937357d588463a0",
+  "changes": "Independent anonymous OVHcloud + Kilo :free fallback after Workers AI; no account/manual key/card; UI unchanged",
+  "published_at": "2026-12-27T06:28:04.110947+00:00",
+  "signature": "1ec5d63f60d1b45eb5d0a5f5e86fa9ba77cdd8e3ca75e930d0b35124ce2b193a2f3ed1987747c74648ec4209dfb8cc928f8f9225cde0f4454d9684358a370a02"
 }
