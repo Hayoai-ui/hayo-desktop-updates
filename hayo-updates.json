@@ -1,9 +1,9 @@
 {
-  "version": "2.0.6",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.6/HAYO-DESKTOP-2.0.6.zip",
-  "sha256": "66f35674ba7dbc3bdf5fbc0e550e02205897703e3bbb277b6691fde0438840bc",
-  "size": 597722,
-  "changes": "Context integrity (serialized planner, commit-only-on-success), stateful resampler + per-stream callback, honest close (no kill with save prompt) and open_url tab verification, SAPI stop race, coalesce/pending fixes, auto-install chained to fresh signed check, rollback journal + floor lowering, sensitive facts/secrets never sent to engines (Kilo context leak closed), goal executes approval-captured tasks, download cancel works, lists off GUI thread. 771 tests OK (61 skipped). Device voice acceptance pending.",
-  "published_at": "2026-12-27T23:07:21.621303+00:00",
-  "signature": "113245cdeab2c71da052c683c9d89753429a5829afc4ab06dc2a7a3154edc1bbe80e2f18f05207f8fc3dd1f9cb57e6c2bcaacdc76c9c506a10d1b23e1ff1540b"
+  "version": "2.0.7",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.7/HAYO-DESKTOP-2.0.7.zip",
+  "sha256": "3c2cb243cde458f2900397061e4604837aa17af52d9837616d5182e7ab9f5e85",
+  "size": 598675,
+  "changes": "Cycle 13: standing approval no side-effect ride-along, repeat-last never-relay metadata, full approval step detail reaches dialog, pending invalidation on link/unlink + generation guard, post-swap file hash verification, strict manifest version, AGC gate/hold fix (quiet steady speech opens gate, no self-gating), final bubble seq after echo/duplicate classification, mic identity name+hostapi, rings static layer no rebuild on state change, brain ask prefix intent. 777 tests OK (61 skipped). Device voice acceptance pending.",
+  "published_at": "2026-12-27T23:15:41.244846+00:00",
+  "signature": "431d821851cf70a03f2c46253971df322bab66e16c4023122dc702cdc38118df6ea7e1f93e8b161c03521326506c3ce4327d732663fac978c04785d5ddf57109"
 }
