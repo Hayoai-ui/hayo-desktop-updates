@@ -1,9 +1,9 @@
 {
-  "version": "2.0.7",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.7/HAYO-DESKTOP-2.0.7.zip",
-  "sha256": "3c2cb243cde458f2900397061e4604837aa17af52d9837616d5182e7ab9f5e85",
-  "size": 598675,
-  "changes": "Cycle 13: standing approval no side-effect ride-along, repeat-last never-relay metadata, full approval step detail reaches dialog, pending invalidation on link/unlink + generation guard, post-swap file hash verification, strict manifest version, AGC gate/hold fix (quiet steady speech opens gate, no self-gating), final bubble seq after echo/duplicate classification, mic identity name+hostapi, rings static layer no rebuild on state change, brain ask prefix intent. 777 tests OK (61 skipped). Device voice acceptance pending.",
-  "published_at": "2026-12-27T23:15:41.244846+00:00",
-  "signature": "431d821851cf70a03f2c46253971df322bab66e16c4023122dc702cdc38118df6ea7e1f93e8b161c03521326506c3ce4327d732663fac978c04785d5ddf57109"
+  "version": "2.0.9",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.9/HAYO-DESKTOP-2.0.9.zip",
+  "sha256": "ce876de81bac97d7de682dc855a6d00f536c336ac041fdd7a9c9cf27edb3a2bb",
+  "size": 610098,
+  "changes": "Cycle 15 self-restart root fix: bridge/workflow/routine/goal wrappers nest restart_requested, UI watchers checked top level only, so signed auto-installs (2.0.6/2.0.7 device) never restarted HAYO. Recursive detection + wrapper hoisting + terminal-step stop; ready-signal handshake (old quits only after new code loads, stays if replacement dies); bounded quit with hard-exit fallback; tri-state previous-wait, no single-instance steal; Windows-safe pid probe; child stderr to capped log. Includes cycle 14. 816 tests OK (61 skipped). Device acceptance pending.",
+  "published_at": "2026-12-27T23:55:55.052986+00:00",
+  "signature": "729f0f8503dd66a8dc38f8e745e67f81247f2c303edbc9079bfc0517ec483c5a32fa88e4ef9f99623bba5e3c671f29ef47f3ab3902a965703466b33f50460900"
 }
