@@ -1,8 +1,8 @@
 {
-  "version": "0.8.1",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.8.1/HAYO-DESKTOP-0.8.1.zip",
-  "sha256": "0295677b49a6a4bbf0cc209389218e8b2ac753283774a1136937357d588463a0",
-  "changes": "Independent anonymous OVHcloud + Kilo :free fallback after Workers AI; no account/manual key/card; UI unchanged",
-  "published_at": "2026-12-27T06:28:04.110947+00:00",
-  "signature": "1ec5d63f60d1b45eb5d0a5f5e86fa9ba77cdd8e3ca75e930d0b35124ce2b193a2f3ed1987747c74648ec4209dfb8cc928f8f9225cde0f4454d9684358a370a02"
+  "version": "0.9.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.9.0/HAYO-DESKTOP-0.9.0.zip",
+  "sha256": "efd7a56edfa88254058e0f091641d5ea8e6a68289582c6e2dfde4771c8152bf5",
+  "changes": "HAYO BRAIN complete live wiring: Arabic understanding/context, intelligent free-engine routing, unified tool gate/ledger/verification/recovery, memory correction/backup, learning; UI unchanged; free only, no manual keys",
+  "published_at": "2026-12-27T06:49:14.782584+00:00",
+  "signature": "534524977ec49568ee97f22e6bc85ddf9656370fba88661e5f6201abf20d6044aefebf6f0166499723a704f4df2e838a363e0b8e73334828b050c259174c8d0e"
 }
