@@ -1,10 +1,10 @@
 {
-  "version": "1.16.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.16.0/HAYO-DESKTOP-1.16.0.zip",
-  "sha256": "d3606ef414301b1a8498d0fec7238b265910cda564bfe087cbe00351f3040d1f",
-  "notes": "HAYO DESKTOP 1.16.0",
-  "changes": "## 1.16.0 — Autonomous QC cycle (119+ natural Iraqi/English phrases probed): greetings/chat/emoji/URL never fake file search; English voice-reply/google/screenshot/stop-music; Iraqi volume/media phrases; battery/disk questions local; lock/sleep الحاسبة HIGH; Arabic-Indic digits + percent + جمع calc; local time/date/tomorrow; clock reminders (باجر الساعة 9 / خمسة العصر) with duplicate prevention; triple compound و + بعدين sequence; file move/copy ل+folder; recent files/latest picture; panels/fullscreen variants; app aliases المتصفح/مدير الملفات; engine duplicate submit runs once. UI/rings/voice toggle/self-restart preserved. Package/sign only, not published/installed.",
+  "version": "1.17.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.17.0/HAYO-DESKTOP-1.17.0.zip",
+  "sha256": "1e4448853c1b3874d67feac3a49f2f603f79f0e0f2448ddf80c03981f170136f",
+  "notes": "HAYO DESKTOP 1.17.0",
+  "changes": "## 1.17.0 — One-hour autonomous mission: 102+20 new/unprogrammed phrases probed, zero fake file search/errors after fixes. Dialects/typos (افتخ، بدي/ابي اسمع), recurring daily reminders that reschedule + cancel/list, todo/shopping lists persistent, unit conversion local + live currency web search, wait task for multi-step, zip/backup folder, extractive document summary, image info/rotate/flip/resize (honest VISION limit), content search inside documents, bulk copy/move by extension, rename/print file, camera/latest video/video info, web-page fetch+summarize, real .docx creation, context pronouns (سكرته/وقفها/لخصه), last-activity/undo honesty, settings routes (wallpaper/notifications/night/airplane/language/storage/updates), kill/restart app, minimize-all. UI/rings/voice-off/self-restart preserved. Package/sign only, not published/installed.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "b99e19df381926bbcc4351b1d2e47448ed49d4783ea9a16c46fc55cb52760016fd681b02eae934852abd5f43d2190a5295ab22b18f713ae3318a171a1e582903"
+  "signature": "f5edbbca710c967ddc17ba5653c0ab7cc1d461e2703c3b933f9537de7e47e6a7fd8daaf7d38683b40ebd64a678a8ef366132ca8ad2fdfdfbf0dc31642b4ce500"
 }
