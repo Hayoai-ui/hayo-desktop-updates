@@ -1,10 +1,10 @@
 {
-  "version": "1.18.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.18.0/HAYO-DESKTOP-1.18.0.zip",
-  "sha256": "eee0120537db851b35fadacd35de1b5bbdcc7e36141d392f7ce5d14e9ece7ae4",
-  "notes": "HAYO DESKTOP 1.18.0",
-  "changes": "## 1.18.0 — Remaining stages: VOICE continuous-listening toggle + barge-in interrupt + voice-reply OFF by default; VISION measured image analysis (colors/brightness/edges) + local OCR only if Tesseract present + screen analysis only on explicit request (HIGH) + video info; AUTONOMY goal plan/execute/verify/recover persisted; ADVANCED MEMORY smart local TF-IDF recall + memory health; OFFLINE status/capabilities; capability registry updated honestly. UI/rings/functions preserved. Package/sign only, not published/installed.",
+  "version": "1.19.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.19.0/HAYO-DESKTOP-1.19.0.zip",
+  "sha256": "22c41605fff4f97c9ace76ab073abe2422b2c5d95c2417642e404637ad0d6b20",
+  "notes": "HAYO DESKTOP 1.19.0",
+  "changes": "Voice mic root fix + faster clearer speech + English voice sample; voice reply OFF.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "9375e7e78d222d33be274ba2bfc690c2e2d66512527047f501ba6d1dd75453f5fc8fd2dbef5fe3d1008d4c3aa85095c7cd2630b1f3e04d04009840791070cf0b"
+  "signature": "d4a7c70911e1f2a756e772a8564a85cf223670c7a0c5ce65c22ef4e6ca328566cd1a1668e7ee0cda78e0ba08208df66667073bbdc2601515030a2bd167f55407"
 }
