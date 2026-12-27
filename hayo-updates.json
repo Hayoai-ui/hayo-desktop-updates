@@ -1,8 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.1.0/HAYO-DESKTOP-1.1.0.zip",
-  "sha256": "3ead88134329838606ffbd64ddcaee0365d6156d6b7a823f9f67aebe9f362705",
-  "changes": "Reference UI rebuild: exact approved layout, English UI words, Arabic chat, animated rings/icons, Mr Hayder only; brain/tools preserved",
-  "published_at": "2026-12-27T13:12:53.853788+00:00",
-  "signature": "3a7e3e5bc53da4fa1d363f8b266277490db64cc67f6d4b87056860774a012e39a0cb27044e12aed3d8a125a3b476402a72e28a1d979e5c4db06cbcb0b46b4700"
+  "version": "1.6.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.6.0/HAYO-DESKTOP-1.6.0.zip",
+  "sha256": "47dac6800745ca17cfb2180dbb32b0fb9764d626e20e2172383b833a7f6088dd",
+  "notes": "HAYO DESKTOP 1.6.0",
+  "signature": "772423aebe28b4af77c99c1fb7138d2d8cf4cff4e8f358d2b325b7c9891e3a7c39d58fe7e3b080dc8b276fe963c1a6e126818cfc8e3cd64c974d714d25319609"
 }
