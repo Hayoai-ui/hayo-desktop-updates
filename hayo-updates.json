@@ -1,8 +1,8 @@
 {
-  "version": "0.6.7",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.7/HAYO-DESKTOP-0.6.7.zip",
-  "sha256": "b95c0818145e017ddd79b653257f3d1b57a3864aae5ec2740bbf6f715ed332f0",
-  "changes": "0.6.7 mic selection + exhaustive voice self-test: Windows 0.6.6 listened on the default Microsoft Sound Mapper at RMS 0.000 (-95dBFS) with no transcript while Piper was repaired. Real microphones (Microphone Array/Realtek/WASAPI) now rank above Sound Mapper/virtual aliases, diagnostics test-open candidates and measure actual signal with exact Windows privacy/mute guidance, listening auto-switches after 8s of silence, the chosen mic persists by name+hostapi with a manual picker in the Voice tab, and «فحص الصوت الشامل» reports every voice path pass/fail with exact detail (devices/ranking/signal/Vosk load/Piper load+synthesize/wake variants/planner/engine/controls/standing approval/bridge/update source).",
-  "published_at": "2026-12-27T02:50:00+00:00",
-  "signature": "866e1f4dce9a9527efdc6359ce65a5778af95f061c4adf52156b1611c658b3728e4f70157e718e12d3bd352a23d585424a8d04d8303cc5d1f81a4e157a9d7f0e"
+  "version": "0.6.8",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.8/HAYO-DESKTOP-0.6.8.zip",
+  "sha256": "5ffcb4b2d8bfb309854bd0d3266fc2f80b5479126a3513af8f4fe048fe24dddc",
+  "changes": "0.6.8 lightweight/smooth + resource budgets: GUI refresh no longer blocks 200ms on CPU measure, throttled diff-only UI updates, rings capped/paused hidden with precise frame pacing and frame-time stats, cached model status, lazy indexing/mic list, 2 workers/heavy-job-once/idle near-zero. Piper probe arg-shift UnicodeDecodeError fixed, mic scan all real devices + Windows mic/sound settings commands, standing approval via Hayder explicit chat-permission relay (signed updates/voice models only, logged, revocable).",
+  "published_at": "2026-12-27T03:45:00+00:00",
+  "signature": "0ebb1edefa003f958fcf270175c9c2059023a308d46c71c80ea689ca704c386efebd95396841783c89d661fb3abf6876a24597f263e7d4ca4e6c425958440c01"
 }
