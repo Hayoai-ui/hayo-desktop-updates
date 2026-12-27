@@ -1,10 +1,10 @@
 {
-  "version": "1.14.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.14.0/HAYO-DESKTOP-1.14.0.zip",
-  "sha256": "23e2b77ec21d2147609915c6076bc35c4943a9d279882fea164686fd730f8734",
-  "notes": "HAYO DESKTOP 1.14.0",
-  "changes": "## 1.14.0 — Self-restart fixed: HAYO restarts itself after signed update install (standing approval, no blocking prompt) and on «أعد تشغيل هايو» / tray Restart HAYO; replacement waits for previous process exit before single-instance lock, so no duplicates and bridge reconnects with new version. «اطفي صوت الرد»/«شغل صوت الرد» toggle voice reply + speaker toggle in chat header. UI/rings/functions preserved. Package/sign only, not published/installed.",
+  "version": "1.15.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.15.0/HAYO-DESKTOP-1.15.0.zip",
+  "sha256": "b0092e173f75ab6d114a5ec9afaf1f4fa211e92a697342b816fab4d2c3a7528d",
+  "notes": "HAYO DESKTOP 1.15.0",
+  "changes": "## 1.15.0 — Voice reply naturalness: brisker Piper rate (length_scale 0.84), steadier prosody (noise 0.60/0.75), sentence punctuation/pauses kept, sentence-chunk pipelined synthesis (first chunk plays while next synthesizes), stale queued replies skipped, SAPI fallback calmer rate + male Arabic voice preferred. Text+voice toggle and اطفي/شغل صوت الرد preserved. UI/rings/functions preserved. Package/sign only, not published/installed.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "e718c6176d8af0999973ea617b7f6282981f1651d5213e6dabfe01ffd056a8d7fa63ba4eae01802981a30003bd4f161e7140292fa033eb3d17b38a45be93810a"
+  "signature": "507d7b01002c1f36bc0d63789a39a5bf785af5c445c4536462145886f097356097aff97b05e7fc1e669b23250e6e13126783d2127817672264c27eea8a4a5c08"
 }
