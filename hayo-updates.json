@@ -1,8 +1,8 @@
 {
-  "version": "0.6.1",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.1/HAYO-DESKTOP-0.6.1.zip",
-  "sha256": "6fe7eb88e9cf7e7c3fb599f7e68fd5b77317eb3dfa30a7f4e207ab9bf3889efb",
-  "changes": "0.6.1 Phase 6 completion: fast parallel resumable voice-model download (4MB Range chunks, 8 connections, files in parallel, stuck 0.6.0 partial resumed, retry/backoff, real MB/speed/ETA progress, exact size + SHA-256 + ZIP integrity). Cancel/emergency stop abort downloads/tasks immediately (sockets closed, UI updated, partial kept); emergency stop latches and blocks new commands until explicit reset. Voice linked to command engine: natural long commands split into parallel/sequential subtasks, tracked and verified with spoken success/error report, clarification on ambiguity, continuous conversation after wake word. Sensitive actions HIGH approval; pairing/fullscreen/rings preserved.",
-  "published_at": "2026-12-27T00:14:00+00:00",
-  "signature": "cca2b5626998a123f633716f65fe766578f5f961b6125d2b9dffba9d20c7cd12e7e3004928eafea5b2c0fa34347b7ecb83d8a335b24b09430679c97dfe6a3b07"
+  "version": "0.6.2",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.2/HAYO-DESKTOP-0.6.2.zip",
+  "sha256": "f6824b67a777d38b2706e6f8162f395485de0f5a48cba3b4e5e9e0f8fe3d76ef",
+  "changes": "0.6.2 Piper pin fix: Windows 0.6.1 voice download failed because resolve/main reported Piper ar_JO-kareem-medium total 63221984 vs pinned 63201294 and nothing installed. Official rhasspy/piper-voices registry and the upstream Kareem commit verify 63201294 + SHA-256/MD5 (config 5024 + MD5); 63221984 belongs to other Piper voices in the registry, so it is not blindly accepted. Model+config now pin the verified upstream commit instead of floating main, with pinned hashes and Kareem config-pair validation; any changed size/hash is refused. Stale partials from another URL/size are discarded, hash-mismatch partials deleted for clean retry, wrong-size existing model re-downloaded. Fast parallel resumable download, cancel/emergency latch, voice engine, fullscreen and rings preserved.",
+  "published_at": "2026-12-27T00:40:00+00:00",
+  "signature": "261aa8488c35862624c5740af462550db73f28d25283dd12622930079b7271d353d3106446542038f7b47ce1303e61b087a8452a302594bde4e9a6bcf9d7ad05"
 }
