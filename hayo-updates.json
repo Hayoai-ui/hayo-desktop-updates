@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.0/HAYO-DESKTOP-0.6.0.zip",
-  "sha256": "6137178385c95970d097eadb98cf5ee2319aca39ff8ba1febbdb3b4226315bf9",
-  "changes": "0.6.0 Phase 6: true fullscreen hiding Windows taskbar (F11/button/Arabic command, Esc exits). Local free voice: wake word hayo + Arabic Vosk STT + Piper Arabic male TTS addressing Astaz Hayder, no human pauses, mic off by default with indicator/mute, push-to-talk Ctrl+Alt+H. Models (~396MB) download only on explicit HIGH approval, HTTPS exact-size checked; known commands execute locally with zero Muse credit, unknown questions saved locally without faking Muse answers. Shortcut/screenshot-on-request/long-poll/pairing/routines preserved. Voice indicator is smooth animated rings/core lines only (no central icon/face), pulsing with listening/speaking/executing.",
-  "published_at": "2026-12-26T23:50:00+00:00",
-  "signature": "e74a121e2b6f55dfa4b58be3cf243bd7d8a54e36cc0b796109c56ef8b4be668cf0876c496a5019b51b1e1303281a85479f71fc353b68b92a172529fce8819f09"
+  "version": "0.6.1",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.1/HAYO-DESKTOP-0.6.1.zip",
+  "sha256": "6fe7eb88e9cf7e7c3fb599f7e68fd5b77317eb3dfa30a7f4e207ab9bf3889efb",
+  "changes": "0.6.1 Phase 6 completion: fast parallel resumable voice-model download (4MB Range chunks, 8 connections, files in parallel, stuck 0.6.0 partial resumed, retry/backoff, real MB/speed/ETA progress, exact size + SHA-256 + ZIP integrity). Cancel/emergency stop abort downloads/tasks immediately (sockets closed, UI updated, partial kept); emergency stop latches and blocks new commands until explicit reset. Voice linked to command engine: natural long commands split into parallel/sequential subtasks, tracked and verified with spoken success/error report, clarification on ambiguity, continuous conversation after wake word. Sensitive actions HIGH approval; pairing/fullscreen/rings preserved.",
+  "published_at": "2026-12-27T00:14:00+00:00",
+  "signature": "cca2b5626998a123f633716f65fe766578f5f961b6125d2b9dffba9d20c7cd12e7e3004928eafea5b2c0fa34347b7ecb83d8a335b24b09430679c97dfe6a3b07"
 }
