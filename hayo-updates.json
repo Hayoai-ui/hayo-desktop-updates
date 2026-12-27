@@ -1,9 +1,9 @@
 {
-  "version": "2.0.2",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.2/HAYO-DESKTOP-2.0.2.zip",
-  "sha256": "c52fa03a29e58790229dfd2fd5429a586fb719c8f47d55cecf4463e157b72d0a",
-  "size": 582272,
-  "changes": "Ring smoothness root fix: static scene cached, only moving arcs rasterise per frame, idle 24fps/active 30fps, render-scale adaptation never fps drop, cached background/pens/trig. 706 tests OK (61 skipped). Device smoothness acceptance pending.",
-  "published_at": "2026-12-27T22:15:06.701007+00:00",
-  "signature": "9f5a73fc6ff9ed5bf3fdbbde073d23e7370bca856a75bf978ff95ac33965e65fef35c3c26f467506bb449411777970aa24d1133ceb63dc5709cc803eecda1a02"
+  "version": "2.0.3",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.3/HAYO-DESKTOP-2.0.3.zip",
+  "sha256": "527f3027f4778c650ace84fee730081ee49ef423a09965863ab7953571c91166",
+  "size": 583347,
+  "changes": "Light-stutter pacing fix: 30fps every state (60Hz-aligned), absolute-deadline frame pacing, paint-budget whole-frame render-scale adaptation, fewer ribbon/strand/waveform points. 712 tests OK (61 skipped). Device smoothness acceptance pending.",
+  "published_at": "2026-12-27T22:21:44.986437+00:00",
+  "signature": "238a69b7898e2df1c461c59f03454cf8d8221c5ee65289ebb7a088729ee4f9b5829bb00db5fb266c6ddccbe07dde7a868e80641ae121de59ba8311702f050a02"
 }
