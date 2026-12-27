@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.7.2/HAYO-DESKTOP-0.7.2.zip",
-  "sha256": "191df7c1feeff37c865ca1e2a19b97ea62947a4738526bcc801417669e811200",
-  "changes": "0.7.2 Gemini active-model fix, UI unchanged: Gemini spec model gemini-3-flash-preview (verified working; gemini-2.5-flash returned 404); brain ask planning for plan/long multi-step requests with approvals and verification, simple asks direct; free-only, engine stays untested on device until real probe with securely set key. Light/fast.",
-  "published_at": "2026-12-27T05:12:39+00:00",
-  "signature": "1d4888f80ffb025495be64c7c20dbf24f987cf518093619345a766aef39f85fabb745c2c93f49e447d1029f5fad274d7c01a01facdf84bb08239a909170b5805"
+  "version": "0.8.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.8.0/HAYO-DESKTOP-0.8.0.zip",
+  "sha256": "dd4cac5f7a38771676fe8deccab6657f649d34d1abcab0b205d07ad31ad1d59c",
+  "changes": "HAYO BRAIN A-F: multi-engine architecture, memory/context/planning/recovery, failure tests; UI unchanged; device activation pending",
+  "published_at": "2026-12-27T06:05:11.370716+00:00",
+  "signature": "9ed9d46aa27d6192c2855534d9d41ef66151562b2ab7022772d07073797e6b3bccd797dfa1b530285a4f2b97d6d62edc3ce0cac711ffa31f42903b4a0b415e0f"
 }
