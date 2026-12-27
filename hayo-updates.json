@@ -1,9 +1,9 @@
 {
-  "version": "1.28.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.28.0/HAYO-DESKTOP-1.28.0.zip",
-  "sha256": "c05bc4e2e02ffce49a3db34bd04d4a8ce0697253bcdb6855d59c6d1bd7b37c7d",
-  "size": 827006,
-  "changes": "Full engineering mission: voice/UI/brain/security fixes on English-only base, 604 tests OK.",
-  "published_at": "2026-12-27T20:46:42.457569+00:00",
-  "signature": "9003537ac80247cd664119157e5b363b1747ef16f10aa36c5d3d17056e9d8bed7d6ef82afe87277ec357d115828bb0781070eb7099e7030646c4a856b666fb0b"
+  "version": "2.0.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.0/HAYO-DESKTOP-2.0.0.zip",
+  "sha256": "f886caed4de76dee235d6d8b3249c61278ee9559538a8c45073c278a2b149804",
+  "size": 857839,
+  "changes": "Overnight all-systems development cycles 1-6: voice/language/brain/engines/memory/planning/Windows/Chrome/files/downloads/update recovery/routines/vision/offline. 669 tests OK (61 skipped). Device acceptance pending.",
+  "published_at": "2026-12-27T21:40:16.143262+00:00",
+  "signature": "c8f65e2fb97a16bc7afe20281ee014c766052757bc5051a153a48cc644b0105e32f86c2a058ee7ebd20fe85a4b564ce4f124eee81d5da4fbdf7075b4bd4b3307"
 }
