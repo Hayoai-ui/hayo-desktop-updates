@@ -1,9 +1,9 @@
 {
-  "version": "2.0.5",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.5/HAYO-DESKTOP-2.0.5.zip",
-  "sha256": "2d9e5eab8a8ef97266b90dbab3730045554999da06822f40c561edc8c8a3426e",
-  "size": 593554,
-  "changes": "Signed update installs without blocking (standing-approval category metadata, bridge never-relay fix, 180s prompt expiry); wrapper security: standing scope only when every HIGH inner step is that scope, otherwise local-only never (bridge/workflow/conditional/routine/goal); link/unlink update source blocked remotely and HIGH locally (publisher key cannot be re-pinned via bridge); rollback kind metadata + backup validation + overlap refusal; install/rollback serialized via update:apply resource; memory read/forget elevated remotely, brain status no longer leaks context text; bounded valid-JSON persistence; self-restart watcher when hidden; ring envelope loops while TTS active + level in every state; AGC/headset retry hardening; cycle 10 fixes. 748 tests OK (61 skipped). Device voice acceptance pending.",
-  "published_at": "2026-12-27T22:47:48.160513+00:00",
-  "signature": "47c263b1a7d0bb38cec6abffe6b9511c74c15a7221ac7ff816d9bfb8deb4d0ee44173ca15ba73b5908cd2c5014376294194d2202544ac8845f1ace8e1474fc06"
+  "version": "2.0.6",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v2.0.6/HAYO-DESKTOP-2.0.6.zip",
+  "sha256": "66f35674ba7dbc3bdf5fbc0e550e02205897703e3bbb277b6691fde0438840bc",
+  "size": 597722,
+  "changes": "Context integrity (serialized planner, commit-only-on-success), stateful resampler + per-stream callback, honest close (no kill with save prompt) and open_url tab verification, SAPI stop race, coalesce/pending fixes, auto-install chained to fresh signed check, rollback journal + floor lowering, sensitive facts/secrets never sent to engines (Kilo context leak closed), goal executes approval-captured tasks, download cancel works, lists off GUI thread. 771 tests OK (61 skipped). Device voice acceptance pending.",
+  "published_at": "2026-12-27T23:07:21.621303+00:00",
+  "signature": "113245cdeab2c71da052c683c9d89753429a5829afc4ab06dc2a7a3154edc1bbe80e2f18f05207f8fc3dd1f9cb57e6c2bcaacdc76c9c506a10d1b23e1ff1540b"
 }
