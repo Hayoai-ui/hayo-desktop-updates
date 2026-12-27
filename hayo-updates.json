@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.7.1/HAYO-DESKTOP-0.7.1.zip",
-  "sha256": "e9f03c3fbc75b61e2b1f0539439161c0a34e6beeb68c3b9668597651c8bec3f9",
-  "changes": "0.7.1 online brain (user: always online, offline is final addition only), UI unchanged: free official cloud engine framework Gemini/Groq/OpenRouter :free/Cloudflare with quota, 429 cooldown and fallback; paid structurally absent; keys DPAPI/env only and refused in commands; engines untested until real probe on device; local planner/memory instant fallback. Light/fast.",
-  "published_at": "2026-12-27T04:55:00+00:00",
-  "signature": "5bf5275c222391d578b342ad27181d9f9d85175eaee89928c8e988e54ed95001dcd363e99e728352776f2e7953e580a43387d01b8bcd5eac2b0ab8b7001d8e0d"
+  "version": "0.7.2",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.7.2/HAYO-DESKTOP-0.7.2.zip",
+  "sha256": "191df7c1feeff37c865ca1e2a19b97ea62947a4738526bcc801417669e811200",
+  "changes": "0.7.2 Gemini active-model fix, UI unchanged: Gemini spec model gemini-3-flash-preview (verified working; gemini-2.5-flash returned 404); brain ask planning for plan/long multi-step requests with approvals and verification, simple asks direct; free-only, engine stays untested on device until real probe with securely set key. Light/fast.",
+  "published_at": "2026-12-27T05:12:39+00:00",
+  "signature": "1d4888f80ffb025495be64c7c20dbf24f987cf518093619345a766aef39f85fabb745c2c93f49e447d1029f5fad274d7c01a01facdf84bb08239a909170b5805"
 }
