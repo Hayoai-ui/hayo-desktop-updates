@@ -1,10 +1,9 @@
 {
-  "version": "1.23.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.23.0/HAYO-DESKTOP-1.23.0.zip",
-  "sha256": "a4b28a4e3859136050767082830b2a3fb13f4313191fa889ae8d4ab508c2594b",
-  "notes": "HAYO DESKTOP 1.23.0",
-  "changes": "Voice level/echo/Done fix + live typed transcript in chat.",
+  "version": "1.24.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.24.0/HAYO-DESKTOP-1.24.0.zip",
+  "sha256": "346f077c8e5f143594b9b722ada0832d2710f4f269630744510e2943d4b91562",
+  "size": 750114,
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "9278691344699d0bc691b835d3e7fb6207827dfe8ad101c37c3db8ee4a2b82d2d18376a345fe9a82fa8689010a8401a612a63afbe8fa46d5a707d994bc46c201"
+  "signature": "2de6df7daf36813daa9970f47c37279f717510844a1132606d04f76c868603e321721c55753468e2837624516492e463dc5d2cb653874c9983804bfeade7b809"
 }
