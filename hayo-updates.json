@@ -1,9 +1,9 @@
 {
-  "version": "1.24.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.24.0/HAYO-DESKTOP-1.24.0.zip",
-  "sha256": "346f077c8e5f143594b9b722ada0832d2710f4f269630744510e2943d4b91562",
-  "size": 750114,
-  "published_at": "2026-12-27",
-  "mandatory": false,
-  "signature": "2de6df7daf36813daa9970f47c37279f717510844a1132606d04f76c868603e321721c55753468e2837624516492e463dc5d2cb653874c9983804bfeade7b809"
+  "version": "1.25.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.25.0/HAYO-DESKTOP-1.25.0.zip",
+  "sha256": "88e09e06f8d375a3030f58669efd5886fa62b517f564eba57707fbf1126229e4",
+  "size": 754174,
+  "changes": "Voice root fix: one recognizer, conversation open, fuzzy English commands, silent garbage, Chrome-only smart open/download.",
+  "published_at": "2026-12-27T19:54:43.406701+00:00",
+  "signature": "bae9179e3720d7c6da3942045d3fbe2cca76c4f127ff697ddc4d7b1322d46cd0535746bec9db4f4813e96e217a57c679a5ff06d7af8880c1cb08dbf84ddaf201"
 }
