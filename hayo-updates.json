@@ -1,7 +1,10 @@
 {
-  "version": "1.13.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.13.0/HAYO-DESKTOP-1.13.0.zip",
-  "sha256": "6c29b27720faa18d17323bd1e764905811afcbe2a04eb4379c21334dfc9da4f3",
-  "notes": "HAYO DESKTOP 1.13.0",
-  "signature": "b56eb02d9d4fec9c76925a1fe2c1b5480f5c8b8b88de0838c1753c8aa1ccec7c29aaf022eb57245c7dfe96717ab226a5e7cce0f8942da8748af4029f4240d700"
+  "version": "1.14.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.14.0/HAYO-DESKTOP-1.14.0.zip",
+  "sha256": "23e2b77ec21d2147609915c6076bc35c4943a9d279882fea164686fd730f8734",
+  "notes": "HAYO DESKTOP 1.14.0",
+  "changes": "## 1.14.0 — Self-restart fixed: HAYO restarts itself after signed update install (standing approval, no blocking prompt) and on «أعد تشغيل هايو» / tray Restart HAYO; replacement waits for previous process exit before single-instance lock, so no duplicates and bridge reconnects with new version. «اطفي صوت الرد»/«شغل صوت الرد» toggle voice reply + speaker toggle in chat header. UI/rings/functions preserved. Package/sign only, not published/installed.",
+  "published_at": "2026-12-27",
+  "mandatory": false,
+  "signature": "e718c6176d8af0999973ea617b7f6282981f1651d5213e6dabfe01ffd056a8d7fa63ba4eae01802981a30003bd4f161e7140292fa033eb3d17b38a45be93810a"
 }
