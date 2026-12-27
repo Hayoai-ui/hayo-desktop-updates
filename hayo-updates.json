@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.0.0/HAYO-DESKTOP-1.0.0.zip",
-  "sha256": "064093cd887703c486da4f610c6510d858fc0e3b1cdb38eeedf4da51039e384b",
-  "changes": "Final HAYO UI: ultra-smooth always-moving rings, side chat, bottom chat bar, screen never off while HAYO runs unless Hayder turns it off; brain/tools preserved",
-  "published_at": "2026-12-27T12:55:12.228194+00:00",
-  "signature": "b64d4a1da24b54d3f790794482715948e9ca4d05a3ea81e57bec9cbc8ebf84d86d9b0d4ea4bd03524e52e7d1e0e4174367a8fe7070797467e7f2ec6b8f91d501"
+  "version": "1.1.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.1.0/HAYO-DESKTOP-1.1.0.zip",
+  "sha256": "3ead88134329838606ffbd64ddcaee0365d6156d6b7a823f9f67aebe9f362705",
+  "changes": "Reference UI rebuild: exact approved layout, English UI words, Arabic chat, animated rings/icons, Mr Hayder only; brain/tools preserved",
+  "published_at": "2026-12-27T13:12:53.853788+00:00",
+  "signature": "3a7e3e5bc53da4fa1d363f8b266277490db64cc67f6d4b87056860774a012e39a0cb27044e12aed3d8a125a3b476402a72e28a1d979e5c4db06cbcb0b46b4700"
 }
