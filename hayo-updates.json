@@ -1,9 +1,9 @@
 {
-  "version": "1.26.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.26.0/HAYO-DESKTOP-1.26.0.zip",
-  "sha256": "185d9b017ec6849de4eae8d5e9f95a1166fe7f3e2e4f61c8775291035a6e56f3",
-  "size": 760291,
-  "changes": "Close actually closes, mic one-press toggle, live typed words both ways, opposites + sequential context.",
-  "published_at": "2026-12-27T20:06:14.704900+00:00",
-  "signature": "751ba2ada9b234e2adb474f85fffe6ace8d99c054d072385665eea5eb70a8e295ca428228741756bf5ac3000af5303faba62e9f88f3e7c45e7fa4e10cecd770c"
+  "version": "1.28.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.28.0/HAYO-DESKTOP-1.28.0.zip",
+  "sha256": "c05bc4e2e02ffce49a3db34bd04d4a8ce0697253bcdb6855d59c6d1bd7b37c7d",
+  "size": 827006,
+  "changes": "Full engineering mission: voice/UI/brain/security fixes on English-only base, 604 tests OK.",
+  "published_at": "2026-12-27T20:46:42.457569+00:00",
+  "signature": "9003537ac80247cd664119157e5b363b1747ef16f10aa36c5d3d17056e9d8bed7d6ef82afe87277ec357d115828bb0781070eb7099e7030646c4a856b666fb0b"
 }
