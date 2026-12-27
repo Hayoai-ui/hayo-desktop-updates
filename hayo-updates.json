@@ -1,10 +1,10 @@
 {
-  "version": "1.21.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.21.0/HAYO-DESKTOP-1.21.0.zip",
-  "sha256": "21e4e13a9eb7188ea0234b3620cf81def4a3899f5a4e313229dee2243f97a735",
-  "notes": "HAYO DESKTOP 1.21.0",
-  "changes": "Decisive voice: mic volume 100%, grammar English commands, AGC quiet-speech fix.",
+  "version": "1.22.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.22.0/HAYO-DESKTOP-1.22.0.zip",
+  "sha256": "d3289b9ee8664d8693cf8f89156f0b20a9c947f7383af38d273026f893afd548",
+  "notes": "HAYO DESKTOP 1.22.0",
+  "changes": "Voice call fix: lgraph EN model, AGC hold, verified Done, anti-repetition/echo.",
   "published_at": "2026-12-27",
   "mandatory": false,
-  "signature": "6f95972a39495bb28513fafb642a629967c6d8d10a3a6280cb9e6bccea228aaa6644c2a9e9b3555ea6a6056bc6c7c9bdcd558e7a1d0f2b53bc7e8f2e8c0d1203"
+  "signature": "57bc953e20a120be613eab3b8b942db7824ec479ed62631973140f38a4998110e0417adb50af5b7cb726cbe2bfaedc1d1ac9ab6178be19f6f4d8a3698a4b9d08"
 }
