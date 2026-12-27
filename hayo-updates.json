@@ -1,8 +1,8 @@
 {
-  "version": "0.6.6",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.6/HAYO-DESKTOP-0.6.6.zip",
-  "sha256": "2a884c8333cf5dc2dd2c6bbf56b4272ee31220a180a8c7ef7332a5b64f24d7a4",
-  "changes": "0.6.6 Piper/wake repair: Windows 0.6.5 listening stayed on and Vosk was ready but wake/commands did not execute, last_transcript empty, and Piper failed InvalidProtobuf ONNX load while piper_ready was true and repair downloaded []. Piper readiness now deep-validates exact size, pinned SHA-256/MD5 and Kareem config pair with piper_state ready/corrupt/missing; repair quarantines corrupt Piper even at exact size, re-downloads it, and verifies child-process load plus actual synthesis before claiming ready. Wake grammar adds هايوا/حايو variants plus an open-recognizer fallback keyword scan that captures wake+command in one utterance and executes it; push-to-talk works while audio is flowing. Diagnostics expose mic RMS/peak/dBFS and last partial/final transcript in Voice tab and حالة الصوت. Standing approval, pairing, routines, fullscreen, fast download and emergency latch preserved.",
+  "version": "0.6.7",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.7/HAYO-DESKTOP-0.6.7.zip",
+  "sha256": "b95c0818145e017ddd79b653257f3d1b57a3864aae5ec2740bbf6f715ed332f0",
+  "changes": "0.6.7 mic selection + exhaustive voice self-test: Windows 0.6.6 listened on the default Microsoft Sound Mapper at RMS 0.000 (-95dBFS) with no transcript while Piper was repaired. Real microphones (Microphone Array/Realtek/WASAPI) now rank above Sound Mapper/virtual aliases, diagnostics test-open candidates and measure actual signal with exact Windows privacy/mute guidance, listening auto-switches after 8s of silence, the chosen mic persists by name+hostapi with a manual picker in the Voice tab, and «فحص الصوت الشامل» reports every voice path pass/fail with exact detail (devices/ranking/signal/Vosk load/Piper load+synthesize/wake variants/planner/engine/controls/standing approval/bridge/update source).",
   "published_at": "2026-12-27T02:50:00+00:00",
-  "signature": "a23ea2cb6b48d7a103814858270f9fd4efeb4de358c6a4dde6127df3cb6600c63b403a5924af396231d031dc431238784c89d84b4ceb7addb6677f330043d509"
+  "signature": "866e1f4dce9a9527efdc6359ce65a5778af95f061c4adf52156b1611c658b3728e4f70157e718e12d3bd352a23d585424a8d04d8303cc5d1f81a4e157a9d7f0e"
 }
