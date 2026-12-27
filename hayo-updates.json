@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.9.0/HAYO-DESKTOP-0.9.0.zip",
-  "sha256": "efd7a56edfa88254058e0f091641d5ea8e6a68289582c6e2dfde4771c8152bf5",
-  "changes": "HAYO BRAIN complete live wiring: Arabic understanding/context, intelligent free-engine routing, unified tool gate/ledger/verification/recovery, memory correction/backup, learning; UI unchanged; free only, no manual keys",
-  "published_at": "2026-12-27T06:49:14.782584+00:00",
-  "signature": "534524977ec49568ee97f22e6bc85ddf9656370fba88661e5f6201abf20d6044aefebf6f0166499723a704f4df2e838a363e0b8e73334828b050c259174c8d0e"
+  "version": "1.0.0",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v1.0.0/HAYO-DESKTOP-1.0.0.zip",
+  "sha256": "064093cd887703c486da4f610c6510d858fc0e3b1cdb38eeedf4da51039e384b",
+  "changes": "Final HAYO UI: ultra-smooth always-moving rings, side chat, bottom chat bar, screen never off while HAYO runs unless Hayder turns it off; brain/tools preserved",
+  "published_at": "2026-12-27T12:55:12.228194+00:00",
+  "signature": "b64d4a1da24b54d3f790794482715948e9ca4d05a3ea81e57bec9cbc8ebf84d86d9b0d4ea4bd03524e52e7d1e0e4174367a8fe7070797467e7f2ec6b8f91d501"
 }
