@@ -1,8 +1,8 @@
 {
-  "version": "0.6.8",
-  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.8/HAYO-DESKTOP-0.6.8.zip",
-  "sha256": "5ffcb4b2d8bfb309854bd0d3266fc2f80b5479126a3513af8f4fe048fe24dddc",
-  "changes": "0.6.8 lightweight/smooth + resource budgets: GUI refresh no longer blocks 200ms on CPU measure, throttled diff-only UI updates, rings capped/paused hidden with precise frame pacing and frame-time stats, cached model status, lazy indexing/mic list, 2 workers/heavy-job-once/idle near-zero. Piper probe arg-shift UnicodeDecodeError fixed, mic scan all real devices + Windows mic/sound settings commands, standing approval via Hayder explicit chat-permission relay (signed updates/voice models only, logged, revocable).",
-  "published_at": "2026-12-27T03:45:00+00:00",
-  "signature": "0ebb1edefa003f958fcf270175c9c2059023a308d46c71c80ea689ca704c386efebd95396841783c89d661fb3abf6876a24597f263e7d4ca4e6c425958440c01"
+  "version": "0.6.9",
+  "url": "https://github.com/Hayoai-ui/hayo-desktop-updates/releases/download/v0.6.9/HAYO-DESKTOP-0.6.9.zip",
+  "sha256": "9d9079b4b5e2912a533242cdedc96769c1cda336c59871edbdb97332c1638b06",
+  "changes": "0.6.9 voice gain/whisper: lightweight AGC before Vosk (target RMS 0.08, up to x128, peak-safe), adaptive noise gate against false wake, exact signal mic persistence by index+hostapi (MME Conjunto vs silent same-name twin), raw/gained/gain diagnostics. Performance preserved.",
+  "published_at": "2026-12-27T04:20:00+00:00",
+  "signature": "34830bb3bb11213f1348a1e2ecd640b91eb5f268d1d7ed34200395d4ffff1ba8d58c302d5a28525ba912aec0e571e35c8fcec457caa9968b0d3cf35d34bbd906"
 }
